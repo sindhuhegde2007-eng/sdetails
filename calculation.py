@@ -1,0 +1,10 @@
+a=10
+b=5
+add=a+b
+sub=a-b
+multi=a*b
+divide=a/b
+print("addition=",add)
+print("subtraction=",sub)
+print("multiplication=",multi)
+print("division=",divide)
